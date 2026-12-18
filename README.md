@@ -21,6 +21,6 @@ A versão WebGL jogável encontra-se disponível diretamente no navegador atrav�
 Recolher as **14 moedas** distribuídas pelo nível e plataformas móveis, falar com o guarda (NPC) e abrir a ponte para concluir o nível.
 
 ## Autores
-- <Bernardo Gomes>
-- <Francisco Figueiras>
--<Wagner Sevene>
+- Bernardo Gomes
+- Francisco Figueiras
+- Wagner Sevene
