@@ -9,7 +9,7 @@ A versão WebGL jogável encontra-se disponível diretamente no navegador atrav�
 ## Conteúdo do Repositório
 - **`/Assets`, `/Packages`, `/ProjectSettings`** — Projeto fonte em Unity (sem ficheiros temporários/cache).
 - **`/Relatorio`** — Relatório final em PDF com a documentação técnica e arquitetura do jogo.
-- **`/Builds`** — Versão compilada do jogo.
+
 
 ## Controlos
 - **WASD** — Movimentação (8 direções)
